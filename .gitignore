@@ -126,6 +126,10 @@ ipch/
 *.sdf
 *.cachefile
 *.VC.db
+
+# SQLite WAL journal files (transient, must not be committed)
+*.db-shm
+*.db-wal
 *.VC.VC.opendb
 
 # Visual Studio profiler
